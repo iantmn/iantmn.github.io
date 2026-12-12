@@ -130,7 +130,7 @@ GitHub Actions runs the suite on every push, in Chromium, Firefox and WebKit, on
 ## Next Steps
 
 - Promote Firefox and WebKit from informational to required in CI, once they pass consistently
-- More of the homelab: the [Authentik](/posts/2026/9/AuthentikTraefik/) and [Renovate](/posts/2026/9/RenovateAutodeploy/) setups from this blog would make good puzzles
+- More of the homelab: my Authentik setup and the [Renovate](/posts/2026/11/RenovateAutodeploy/) deploy loop from this blog would make good puzzles
 
 ## Conclusion
 
